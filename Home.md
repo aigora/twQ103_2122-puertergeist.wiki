@@ -11,3 +11,19 @@ En la siguiente pantalla aparecen unas breves instrucciones del juego y los modo
 En el menú disponemos de 4 opciones: 1 jugador, 2 jugadores, mejores puntuaciones y salir del juego.
 
 ![](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/Images/menu.png?raw=true)
+
+Una vez seleccionamos la opción de un jugador la consola nos pide el nombre del mismo
+
+![](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/Images/nombre%20del%20jugador.png?raw=true)
+
+Ahora accedemos a la zona de puertas, donde nos dan a elegir la dificultad, debemos elegir entre fácil y difícil, cada vez que avancemos contestando bien , de nuevo el juego nos dará a elegir la dificultad de la siguiente pregunta.
+
+
+
+
+
+
+
+
+
+
