@@ -18,6 +18,8 @@ Una vez seleccionamos la opción de un jugador la consola nos pide el nombre del
 
 Ahora accedemos a la zona de puertas, donde nos dan a elegir la dificultad, debemos elegir entre fácil y difícil, cada vez que avancemos contestando bien , de nuevo el juego nos dará a elegir la dificultad de la siguiente pregunta.
 
+![](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/Images/puertas.png?raw=true)
+
 
 
 
