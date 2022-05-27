@@ -1,4 +1,5 @@
 OBJETIVO:
+
 El objetivo del trabajo era programar un juego de preguntas (yincana) en el que se establecían tres puertas (una por pregunta) que había que atravesar. 
 Cada vez que se consiguiese atravesar una "puerta" se obtendría una recompensa, en función de las habilidades mostradas por el jugador. Sus habilidades se medirían en función de su rapidez y de su acierto. 
 
@@ -43,6 +44,46 @@ En la opción de tabla de mejores puntuaciones lo que el juego nos mostrará ser
 ![](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/Images/tabla%20de%20puntuaciones.png?raw=true)
 
 
+FUNCIONES Y FICHEROS:
+
+El menú inicial está compuesto de un switch-case con 4 opciones. Si no se elige la opcion Salir, el menú se muestra una y otra vez utilizándose para ello un do-while.
+
+Hay 3 estructuras principales que son: Pregunta, Jugador y Puntuaciones.
+
+Las funciones principales son:
+```
+int Banner(void);
+```
+Esta función dibuja el logo del programa y muestra las instrucciones.
+
+```
+struct Pregunta LeerPreguntaCSV(int dificultad);
+```
+La función LeerPreguntaCSV es la encargada de leer una pregunta aleatoria de una dificultad seleccionada del fichero preguntas.txt. Para ello utiliza dos funciones auxiliares:
+ContadorLineas y LeerPregunta. ContadorLineas cuenta el número de líneas del fichero preguntas.txt. Solo lee las lineas que comienzan por # (preguntas fáciles) o por $ (preguntas difíciles).
+Las líneas que empiezan por & no las considera. En el fichero preguntas.txt la línea que está al final solo contiene un &, se encuentra ahí para asegurarse que la penúltima línea tiene un retorno de carro.
+La función LeerPregunta se sitúa en la línea que le indican y lee y asigna la pregunta, las respuestas y la respuesta correcta, así como el número de pregunta solicitada.
+La función LeerPreguntaCSV genera un número aleatorio entre 1 y el número de líneas (fáciles o difíciles), y luego pide que se lea la pregunta que hay en esa línea correspondiente al número aleatorio usando la función LeerPregunta.
+
+```
+int EscribirPuntuacionJugadoresCSV(struct Jugador jug[2], int num_jugadores);
+```
+La función EscribirPuntuacionJugadoresCSV se encarga de recoger la puntuación conseguida por cada jugador. Para ello abre el fichero de puntuaciones, en modo escritura, posicionándose al final del archivo, y guarda las mismas teniendo en cuenta si la partida ha sido individual o multijugador. 
+
+```
+struct Puntuaciones LeerPuntuacionJugadoresCSV(int num_jugadores);
+```
+Esta función utiliza los datos almacenados en el fichero de puntuaciones. Y es utilizada pr la función LeerEstadisticas.
+```
+int ComenzarJuego(int num_jugadores);
+```
+La función ComenzarJuego arranca la partida. Pide el nombre al jugador/es. Va preguntando qué nivel de pregunta elegimos y nos la muestra en pantalla. Si fallamos la respuesta, nos informa y se vuelve a mostrar la pregunta (usando un bucle do-while), y va contando los intentos que utiliza el jugador para conseguir la respuesta correcta.
+También va registrando el tiempo empleado. Al final de la partida muestra en pantalla las puntuaciones conseguidas. Y si es partida multijugador nos indica quién de los dos ha ganado. 
+ 
+```
+int LeerEstadisticas(void);
+```
+Esta función nos sirve para mostrar las mejores puntuaciones. Primero nos muestra las de las partidas individuales, cuenta un tiempo (temporizador de 15 segundos) indicado y muestra los mejores tiempos de las partidas multijugador. 
 
 
 
