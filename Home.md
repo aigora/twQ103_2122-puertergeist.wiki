@@ -1,5 +1,8 @@
-Puertergeist wiki:
+OBJETIVO:
+El objetivo del trabajo era programar un juego de preguntas (yincana) en el que se establecían tres puertas (una por pregunta) que había que atravesar. 
+Cada vez que se consiguiese atravesar una "puerta" se obtendría una recompensa, en función de las habilidades mostradas por el jugador. Sus habilidades se medirían en función de su rapidez y de su acierto. 
 
+TUTORIAL:
 
 Según iniciamos el programa nos encontramos con el título del juego así como con una cita del autor Gregory Maguire para ambientar el juego y preparar al jugador para lo que se le avecina.
 
