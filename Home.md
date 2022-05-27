@@ -28,7 +28,13 @@ Tras tres rondas de preguntas el programa te da la puntuación final y el tiempo
 
 ![](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/Images/puntuacion.png?raw=true)
 
-Si a la hora de jugar decidimos jugar con dos jugadores, el juego nos pedirá dos nombres distintos.
+Si a la hora de jugar decidimos jugar con dos jugadores, el programa nos pedirá dos nombres distintos.
+
+![](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/Images/2%20jugadores.png?raw=true)
+
+El juego será exactamente igual con 3 rondas para cada uno, en las que se podrá elegir entre fácil y difícil en cada pregunta.
+
+En la opción de tabla de mejores puntuaciones lo que el juego nos mostrará será los 10 mejores resultados de las partidas jugadas, tanto en individual como en 1vs1
 
 
 
