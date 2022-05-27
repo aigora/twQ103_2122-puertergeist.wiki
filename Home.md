@@ -12,7 +12,7 @@ En el menú disponemos de 4 opciones: 1 jugador, 2 jugadores, mejores puntuacion
 
 ![](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/Images/menu.png?raw=true)
 
-Una vez seleccionamos la opción de un jugador la consola nos pide el nombre del mismo
+Una vez seleccionamos la opción de un jugador la consola nos pide el nombre del mismo.
 
 ![](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/Images/nombre%20del%20jugador.png?raw=true)
 
@@ -20,11 +20,15 @@ Ahora accedemos a la zona de puertas, donde nos dan a elegir la dificultad, debe
 
 ![](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/Images/puertas.png?raw=true)
 
-Aquí tenemos un ejemplo de pregunta, como se puede ver si fallas te deja seguir contestando hasta que se acierte y se pase a la siguiente pregunta, aunque esto se ve afectado en la puntuación final
+Aquí tenemos un ejemplo de pregunta, como se puede ver si fallas te deja seguir contestando hasta que se acierte y se pase a la siguiente pregunta, aunque esto se ve afectado en la puntuación final.
 
 ![](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/Images/ejemplo%20de%20pregunta.png?raw=true)
 
-Tras tres rondas de preguntas el programa te da la puntuación final y el tiempo empleado para contestar las preguntas
+Tras tres rondas de preguntas el programa te da la puntuación final y el tiempo empleado para contestar las preguntas.
+
+![](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/Images/puntuacion.png?raw=true)
+
+Si a la hora de jugar decidimos jugar con dos jugadores, el juego nos pedirá dos nombres distintos.
 
 
 
