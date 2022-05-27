@@ -9,3 +9,5 @@ En la siguiente pantalla aparecen unas breves instrucciones del juego y los modo
 ![](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/Images/instrucciones.png?raw=true)
 
 En el menú disponemos de 4 opciones: 1 jugador, 2 jugadores, mejores puntuaciones y salir del juego.
+
+![](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/Images/menu.png?raw=true)
