@@ -36,7 +36,7 @@ El juego será exactamente igual con 3 rondas para cada uno, en las que se podr�
 
 En la opción de tabla de mejores puntuaciones lo que el juego nos mostrará será los 10 mejores resultados de las partidas jugadas, tanto en individual como en 1vs1
 
-
+![](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/Images/tabla%20de%20puntuaciones.png?raw=true)
 
 
 
