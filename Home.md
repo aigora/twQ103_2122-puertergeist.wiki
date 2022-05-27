@@ -1,9 +1,9 @@
-#OBJETIVO:
+# OBJETIVO:
 
 El objetivo del trabajo era programar un juego de preguntas (yincana) en el que se establecían tres puertas (una por pregunta) que había que atravesar. 
 Cada vez que se consiguiese atravesar una "puerta" se obtendría una recompensa, en función de las habilidades mostradas por el jugador. Sus habilidades se medirían en función de su rapidez y de su acierto. 
 
-#TUTORIAL:
+# TUTORIAL:
 
 Según iniciamos el programa nos encontramos con el título del juego así como con una cita del autor Gregory Maguire para ambientar el juego y preparar al jugador para lo que se le avecina.
 
@@ -44,7 +44,7 @@ En la opción de tabla de mejores puntuaciones lo que el juego nos mostrará ser
 ![](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/Images/tabla%20de%20puntuaciones.png?raw=true)
 
 
-#FUNCIONES Y FICHEROS:
+# FUNCIONES Y FICHEROS:
 
 El menú inicial está compuesto de un switch-case con 4 opciones. Si no se elige la opcion Salir, el menú se muestra una y otra vez utilizándose para ello un do-while.
 
@@ -73,7 +73,7 @@ La función EscribirPuntuacionJugadoresCSV se encarga de recoger la puntuación 
 ```
 struct Puntuaciones LeerPuntuacionJugadoresCSV(int num_jugadores);
 ```
-Esta función utiliza los datos almacenados en el fichero de puntuaciones. Y es utilizada pr la función LeerEstadisticas.
+Esta función utiliza los datos almacenados en el fichero de puntuaciones. Y es utilizada por la función LeerEstadisticas.
 ```
 int ComenzarJuego(int num_jugadores);
 ```
@@ -83,7 +83,7 @@ También va registrando el tiempo empleado. Al final de la partida muestra en pa
 ```
 int LeerEstadisticas(void);
 ```
-Esta función nos sirve para mostrar las mejores puntuaciones. Primero nos muestra las de las partidas individuales, cuenta un tiempo (temporizador de 15 segundos) indicado y muestra los mejores tiempos de las partidas multijugador. 
+Esta función nos sirve para mostrar las mejores puntuaciones. Primero nos muestra las de las partidas individuales, cuenta un tiempo (temporizador de 15 segundos) indicado y posteriormente muestra los mejores tiempos de las partidas multijugador. 
 
 
 
