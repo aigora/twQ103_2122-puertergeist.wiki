@@ -1,5 +1,6 @@
 Puertergeist wiki:
 
+
 Según iniciamos el programa nos encontramos con el título del juego así como con una cita del autor Gregory Maguire para ambientar el juego y preparar al jugador para lo que se le avecina.
 
 ![](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/Images/banner.png?raw=true)
