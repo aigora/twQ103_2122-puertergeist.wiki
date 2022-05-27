@@ -2,7 +2,7 @@
 
 El objetivo del trabajo era programar un juego de preguntas (yincana) en el que se establecían tres puertas (una por pregunta) que había que atravesar. 
 Cada vez que se consiguiese atravesar una "puerta" se obtendría una recompensa, en función de las habilidades mostradas por el jugador. Sus habilidades se medirían en función de su rapidez y de su acierto. 
-Para el diseño de la aplicación se ha seguido el siguiente ![Diagrama de flujo.](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/diagrama_de_flujo.png)
+Para el diseño de la aplicación se ha seguido el siguiente [Diagrama de flujo](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/diagrama_de_flujo.png).
 
 # TUTORIAL:
 
