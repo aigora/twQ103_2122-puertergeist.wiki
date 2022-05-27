@@ -20,6 +20,14 @@ Ahora accedemos a la zona de puertas, donde nos dan a elegir la dificultad, debe
 
 ![](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/Images/puertas.png?raw=true)
 
+Aquí tenemos un ejemplo de pregunta, como se puede ver si fallas te deja seguir contestando hasta que se acierte y se pase a la siguiente pregunta, aunque esto se ve afectado en la puntuación final
+
+![](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/Images/ejemplo%20de%20pregunta.png?raw=true)
+
+Tras tres rondas de preguntas el programa te da la puntuación final y el tiempo empleado para contestar las preguntas
+
+
+
 
 
 
