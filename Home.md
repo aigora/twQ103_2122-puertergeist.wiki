@@ -2,6 +2,7 @@
 
 El objetivo del trabajo era programar un juego de preguntas (yincana) en el que se establecían tres puertas (una por pregunta) que había que atravesar. 
 Cada vez que se consiguiese atravesar una "puerta" se obtendría una recompensa, en función de las habilidades mostradas por el jugador. Sus habilidades se medirían en función de su rapidez y de su acierto. 
+Para el diseño de la aplicación se ha seguido el siguiente ![Diagrama de flujo.](https://github.com/aigora/twQ103_2122-puertergeist/blob/master/diagrama_de_flujo.png)
 
 # TUTORIAL:
 
@@ -46,6 +47,7 @@ En la opción de tabla de mejores puntuaciones lo que el juego nos mostrará ser
 
 # FUNCIONES Y FICHEROS:
 
+## FUNCIONES:
 El menú inicial está compuesto de un switch-case con 4 opciones. Si no se elige la opcion Salir, el menú se muestra una y otra vez utilizándose para ello un do-while.
 
 Hay 3 estructuras principales que son: Pregunta, Jugador y Puntuaciones.
@@ -78,13 +80,18 @@ Esta función utiliza los datos almacenados en el fichero de puntuaciones. Y es 
 int ComenzarJuego(int num_jugadores);
 ```
 La función ComenzarJuego arranca la partida. Pide el nombre al jugador/es. Va preguntando qué nivel de pregunta elegimos y nos la muestra en pantalla. Si fallamos la respuesta, nos informa y se vuelve a mostrar la pregunta (usando un bucle do-while), y va contando los intentos que utiliza el jugador para conseguir la respuesta correcta.
-También va registrando el tiempo empleado. Al final de la partida muestra en pantalla las puntuaciones conseguidas. Y si es partida multijugador nos indica quién de los dos ha ganado. 
+También va registrando el tiempo empleado. Al final de la partida muestra en pantalla las puntuaciones conseguidas. Y si es partida multijugador nos indica quién de los dos ha ganado. Para la parte principal se ha utilizado un doble bucle 'for' ejecutando el mismo código para las 3 preguntas y los 2 jugadores.
  
 ```
 int LeerEstadisticas(void);
 ```
 Esta función nos sirve para mostrar las mejores puntuaciones. Primero nos muestra las de las partidas individuales, cuenta un tiempo (temporizador de 15 segundos) indicado y posteriormente muestra los mejores tiempos de las partidas multijugador. 
 
+## FICHEROS:
+
+Hemos utilizado dos ficheros: uno de puntuaciones, que almacena las puntuaciones de los jugadores; y otro para las preguntas, que contiene las preguntas que se lanzan al jugador discriminadas en fáciles y difíciles.
+
+El fichero de puntuaciones se crea solo si no existe. El fichero de preguntas utiliza un formato CSV separado por ';' y el fichero de puntuaciones utiliza un formato de CSV separado por espacios.
 
 
 
